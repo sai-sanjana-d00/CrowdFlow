@@ -1,4 +1,4 @@
-# CROWDFLOW: CROWD FLOW PREDICTION AND SIMULATION
+# CROWDFLOW
 
 ### Deep Learning-Based Crowd Trajectory Prediction with Social Interaction and Social Force Integration
 
