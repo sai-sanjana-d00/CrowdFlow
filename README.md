@@ -1,6 +1,4 @@
-# CROWDFLOW
-
-### Deep Learning-Based Crowd Trajectory Prediction with Social Interaction and Social Force Integration
+# CROWDFLOW: Spatial-Temporal Graph Attention CVAE with Anisotropic Social Force Potential for Collision-Free Pedestrian Crowd Simulation
 
 ## 1. PROJECT OVERVIEW
 
