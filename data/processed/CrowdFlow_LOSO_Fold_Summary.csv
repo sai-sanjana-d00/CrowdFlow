@@ -1,0 +1,6 @@
+fold,test_scene,training_samples,validation_samples,testing_samples
+1,eth,1835,429,561
+2,hotel,1975,541,301
+3,zara01,1717,530,579
+4,zara02,1503,420,912
+5,students03,1794,520,521

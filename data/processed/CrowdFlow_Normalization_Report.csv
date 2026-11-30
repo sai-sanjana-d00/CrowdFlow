@@ -1,0 +1,16 @@
+test_scene,partition,samples,status,errors
+eth,train,1835,PASS,0
+eth,validation,429,PASS,0
+eth,test,561,PASS,0
+hotel,train,1975,PASS,0
+hotel,validation,541,PASS,0
+hotel,test,301,PASS,0
+zara01,train,1717,PASS,0
+zara01,validation,530,PASS,0
+zara01,test,579,PASS,0
+zara02,train,1503,PASS,0
+zara02,validation,420,PASS,0
+zara02,test,912,PASS,0
+students03,train,1794,PASS,0
+students03,validation,520,PASS,0
+students03,test,521,PASS,0

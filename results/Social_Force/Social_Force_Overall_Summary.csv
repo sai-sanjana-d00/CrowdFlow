@@ -1,0 +1,3 @@
+model,total_test_windows,total_pedestrians,mean_ADE_m,mean_FDE_m,mean_collision_rate_percent,mean_personal_space_violation_rate_percent,mean_windows_with_collision_percent,mean_minimum_inter_pedestrian_distance_m,mean_inference_time_seconds
+ST-GAT-CVAE,2874,24945,0.6251197236682682,1.325302352738042,1.7681979214352022,8.112561019461612,42.61962834988391,0.024716033041477202,0.008728466489570444
+ST-GAT-CVAE + Social Force,2874,24945,0.5936928945577489,1.3009234490398445,1.7745769003316654,8.048190640028839,42.334598435789054,0.01719208254944533,0.007209481490442258

@@ -1,0 +1,6 @@
+fold,held_out_scene,best_epoch,best_validation_ADE_m,validation_FDE_m,training_seconds,checkpoint
+1,eth,12,0.3950499215111173,0.8597109525072458,708.0196702480316,/content/drive/MyDrive/CrowdFlow/models/Baseline_LSTM_CVAE/Baseline_LSTM_CVAE_eth.pt
+2,hotel,1,0.4615183230706809,0.9567971256983413,286.4364426136017,/content/drive/MyDrive/CrowdFlow/models/Baseline_LSTM_CVAE/Baseline_LSTM_CVAE_hotel.pt
+3,zara01,17,0.4534609357137455,0.9990447614517713,825.302588224411,/content/drive/MyDrive/CrowdFlow/models/Baseline_LSTM_CVAE/Baseline_LSTM_CVAE_zara01.pt
+4,zara02,4,0.4631052574149852,0.9795932494889662,308.7219862937927,/content/drive/MyDrive/CrowdFlow/models/Baseline_LSTM_CVAE/Baseline_LSTM_CVAE_zara02.pt
+5,students03,16,0.39667027914648345,0.8369424402469676,818.6886479854584,/content/drive/MyDrive/CrowdFlow/models/Baseline_LSTM_CVAE/Baseline_LSTM_CVAE_students03.pt

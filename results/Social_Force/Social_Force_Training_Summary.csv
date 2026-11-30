@@ -1,0 +1,6 @@
+scene,status,training_samples,validation_samples,best_epoch,best_val_ADE_m
+eth,Full-dataset training completed,1835,429,3,0.37057237743914545
+hotel,Full-dataset training completed,1975,541,1,0.4343425444776602
+zara01,Full-dataset training completed,1717,530,4,0.40853978970421934
+zara02,Full-dataset training completed,1503,420,1,0.4329704554130634
+students03,Full-dataset training completed,1794,520,1,0.4158668120893148

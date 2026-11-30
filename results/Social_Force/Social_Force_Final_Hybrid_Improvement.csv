@@ -1,0 +1,3 @@
+comparison,ADE_change_percent,FDE_change_percent,collision_reduction_percent,personal_space_reduction_percent,collision_window_reduction_percent
+Hybrid vs Original ST-GAT,-3.3626969192245144,-1.3352023637524177,98.42320196721019,5.320248774531969,72.45416965054532
+Hybrid vs Raw Social Force,1.752749193505675,0.5137454753779426,98.4288700007416,4.562988940169728,72.2687093899482
